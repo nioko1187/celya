@@ -2,172 +2,1540 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <title>Mon Cadeau de Noël Secret</title>
-    <link rel="stylesheet" href="../style.css">
-</head>
-<body>
-
-    <h1>TADA TON CALENDRIER PERSO(ET GRATUIT😘)</h1>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calendrier de l'Avent • Célya</title>
     
-    <div class="calendrier">
-        
-        <div class="jour" data-jour="1">
-            <button onclick="ouvrirJour(1)">Jour 1</button>
-            <div class="contenu-cache">
-                <p>Mon premier cadeau est : <a href="https://open.spotify.com/playlist/7bWJEIyX854rFbswniIBjl?si=e1ec2552ab4848e7">Une playlist faite avec des musique que j'écoute pour que tu me connaisses un peu mieux !</a></p>
-            </div>
-        </div>
-        <div class="jour" data-jour="2">
-            <button onclick="ouvrirJour(2)">Jour 2</button>
-            <div class="contenu-cache">
-                <p>Voilà des poème que j'ai fait pour toi (avec les conseil d'une pote) <a href="autre/poeme.html">Lire le poème</a></p>
-            </div>
-        </div>
-        <div class="jour" data-jour="3">
-            <button onclick="ouvrirJour(3)">Jour 3</button>
-            <div class="contenu-cache">
-                <p>3ème jour c'est une photo de moi (pas ouf le cadeau mais bon) <a href="autre/moi.jpg">Voir la photo</a></p>
-            </div>
-        </div>
-        <div class="jour" data-jour="4">
-            <button onclick="ouvrirJour(4)">Jour 4</button>
-            <div class="contenu-cache">
-                <p>Un petit message pour toi !!<a href="autre/texte.html">Lire le mot</a></p>
-            </div>
-        </div>
-        <div class="jour" data-jour="5">
-            <button onclick="ouvrirJour(5)">Jour 5</button>
-            <div class="contenu-cache">
-                <p>Une liste de chose que je voudrais faire avec toi quand on se verra ! <a href="autre/liste.html">Voir la liste</a></p>
-            </div>
-        </div>
-        <div class="jour" data-jour="6">
-            <button onclick="ouvrirJour(6)">Jour 6</button>
-            <div class="contenu-cache">
-                <p>Une liste de film que j'aimerai regarder avec toi ! <a href="autre/film.html">Voir la liste</a></p>
-            </div>
-        </div>
-        <div class="jour" data-jour="7">
-            <button onclick="ouvrirJour(7)">Jour 7</button>
-            <div class="contenu-cache">
-                <h3>Une citation drôle qu'on m'a toujours dite. <a href="autre/citation.html">Lire la citation</a></h3>
-            </div>
-        </div>
-        <div class="jour" data-jour="8">
-            <button onclick="ouvrirJour(8)">Jour 8</button>
-            <div class="contenu-cache">
-                <p>Des musiques que j'aime et que je veux partager avec toi.<a href="autre/musique.html" >Voir les musiques</a></p>
-            </div>
-        </div>
-        <div class="jour" data-jour="9">
-            <button onclick="ouvrirJour(9)">Jour 9</button>
-            <div class="contenu-cache">
-                <p>Liste de chose que j'admire chez toi ! <a href="autre/admiration.html">Voir la liste</a></p>
-            </div>
-        </div>
-        <div class="jour" data-jour="10">
-            <button onclick="ouvrirJour(10)">Jour 10</button>
-            <div class="contenu-cache">
-                <p>des meme que j'ai fait rien que pour toi. <a href="autre/meme.html">Voir les memes</a></p>
-            </div>
-        </div>     
-        <div class="jour" data-jour="11">
-            <button onclick="ouvrirJour(11)">Jour 11</button>
-            <div class="contenu-cache">
-                <p>Tu peux me poser la question la plus embarrassante que tu veux.</p>
-            </div>
-        </div>
-        <div class="jour" data-jour="12">
-            <button onclick="ouvrirJour(12)">Jour 12</button>
-            <div class="contenu-cache">
-                <p>Le film que j'ai regardé en secret cette semaine : Vaiana 2 (j'avais pas regarder). Tu juge pas !</p>
-            </div>
-        </div>
-        <div class="jour" data-jour="13">
-            <button onclick="ouvrirJour(13)">Jour 13</button>
-            <div class="contenu-cache">
-                <p>Mon plus grand rêve. <a href="autre/reve.html">Lire plus</a></p>
-            </div>
-        </div>
-        <div class="jour" data-jour="14">
-            <button onclick="ouvrirJour(14)">Jour 14</button>
-            <div class="contenu-cache">
-                <p>Savais-tu que l'energie nucléaire et l'énergie la plus verte au monde ?(j'ai rien trouver de mieux, et je l'ai vue en cours)</p>
-            </div>
-        </div>
-        <div class="jour" data-jour="15">
-            <button onclick="ouvrirJour(15)">Jour 15</button>
-            <div class="contenu-cache">
-                <p>Une histoire courte que j'ai inventée.<a href="autre/histoire.html">Lire l'histoire</a></p>
-            </div>
-        </div>
-        <div class="jour" data-jour="16">
-            <button onclick="ouvrirJour(16)">Jour 16</button>
-            <div class="contenu-cache">
-                <p><p>Une Tierlist de ce que je mange. <a href="autre/chose.html">Voir la Tierlist</a></p></p>
-            </div>
-        </div>
-        <div class="jour" data-jour="17">
-            <button onclick="ouvrirJour(17)">Jour 17</button>
-            <div class="contenu-cache">
-                <p>Une recette de mon plats favori. <a href="https://www.marmiton.org/recettes/recette_lasagnes-a-la-bolognaise_18215.aspx">Voir la recette</a></p>
-            </div>
-        </div>
-        <div class="jour" data-jour="18">
-            <button onclick="ouvrirJour(18)">Jour 18</button>
-            <div class="contenu-cache">
-                <p>Trois raisons pour lesquelles je suis si heureux de t'avoir trouvée : 1. Tu me rend heureux chaque jour 2. Personne n'a été aussi bienveillant avec moi avant 3. J'adore ta présence</p>
-            </div>
-        </div>
-        <div class="jour" data-jour="19">
-            <button onclick="ouvrirJour(19)">Jour 19</button>
-            <div class="contenu-cache">
-                <p>C'est exactement ma tête quand je vois ta notification ! <a href="https://c.tenor.com/iunt0_AmscoAAAAd/tenor.gif">Regarder mon humeur</a></p>
-            </div>
-        </div>
-        <div class="jour" data-jour="20">
-            <button onclick="ouvrirJour(20)">Jour 20</button>
-            <div class="contenu-cache">
-                <p><p>Je suis Bélier et apparemment on est 80% compatible(trouver sois sur un site de con sois sur un vrai truc) ! 😉</p></p>
-            </div>
-        </div>
-        
-        <div class="jour" data-jour="21">
-            <button onclick="ouvrirJour(21)">Jour 21</button>
-            <div class="contenu-cache">
-                <p>Les trois mots qui te décrivent le mieux : 1. Gentille 2. Magnifique 3. Douce.</p>
-            </div>
-        </div>
-        <div class="jour" data-jour="22">
-            <button onclick="ouvrirJour(22)">Jour 22</button>
-            <div class="contenu-cache">
-                <p><p>C'est ce que j'écoute tous les matins pour me réveiller ! <a href="autre/reveille.html">Écouter l'énergie</a></p></p>
-            </div>
-        </div>
-        <div class="jour" data-jour="23">
-            <button onclick="ouvrirJour(23)">Jour 23</button>
-            <div class="contenu-cache">
-                <p><p>Le livre/jeu qui a forgé mon enfance est : WII Sport a l'ancienne.</p></p>
-            </div>
-        </div>
-        <div class="jour" data-jour="24">
-            <button onclick="ouvrirJour(24)">Jour 24</button>
-            <div class="contenu-cache">
-                <p>Tu es la personne qui me fait sentir le plus épanouie à l'heure actuelle dans ma vie. Merci.</p>
-            </div>
-        </div>
-<div class="jour" data-jour="25">
-    <button onclick="ouvrirJour(25)">Jour 25</button>
-    <div class="contenu-cache">
-        <div class="coeur-container">
-            <span id="coeurAnimation" class="emoji-bouton">❤️</span>
-            <div id="messageFinal" class="message-cache">
-                <p>JOYEUX NOËL mon coeur ! Je voulais te remercier pour ces 7 mois (oui déjà) passé avec toi. J'adore chaque moment qu'on passe et je prie pour que cela continue encore longtemps.(le plus longtemps possible).Je sais que la surprise n'est pas ouf mais bon jme dis qu'un texte sortie tout droit du coeur sera mieux qu'un truc fait a la vas vite.Fin bref, tous sa pour te dire que je t'aime et que j'aimerai que notre relation continue ainsi(même évolué jdirais pas non),Je t'aime Célya n'en doute jamais parfois j'ai juste pas les mots pour te le dire ou encore les actions mais sa change pas mes sentiments envers toi et sa ne changera jamais.J'adore te rendre heureuse.Je t'aime mon coeur❤️ <br> Jean </p>
-                </div>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts : Playfair Display (élégant/romantique) & Inter (interface moderne) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome pour les icônes festives -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Tone.js pour les effets sonores féeriques synthétisés -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.js"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        obsidian: {
+                            950: '#05070b',
+                            900: '#0a0f18',
+                            800: '#111927',
+                            700: '#1b263b',
+                        },
+                        canard: {
+                            300: '#5eead4',
+                            400: '#2dd4bf',
+                            500: '#14b8a6',
+                            600: '#0d9488',
+                            800: '#115e59',
+                            900: '#134e4a',
+                        },
+                        mauve: {
+                            200: '#e9d5ff',
+                            300: '#d8b4fe',
+                            400: '#c084fc',
+                            500: '#a855f7',
+                            600: '#9333ea',
+                            950: '#240b36',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Styles personnalisés : ambiance Noir profond, Bleu Canard, Bleu & Mauve */
+        body {
+            background: radial-gradient(circle at top, #0c2e38 0%, #190d2e 50%, #05070b 100%);
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* Canvas de neige en arrière-plan */
+        #snow-canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        /* Effet verre dépoli sombre aux reflets bleu canard */
+        .glass-panel {
+            background: rgba(10, 15, 24, 0.78);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(45, 212, 191, 0.25);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.65);
+        }
+
+        /* Cartes des 25 cases du calendrier */
+        .advent-door {
+            transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .advent-door:hover:not(.door-locked) {
+            transform: translateY(-5px) scale(1.02);
+            box-shadow: 0 15px 30px rgba(45, 212, 191, 0.22), 0 0 22px rgba(168, 85, 247, 0.2);
+            border-color: rgba(45, 212, 191, 0.8);
+        }
+
+        /* Animation de secousse douce quand une case est encore verrouillée */
+        @keyframes gentleShake {
+            0%, 100% { transform: translateX(0); }
+            20% { transform: translateX(-6px) rotate(-1deg); }
+            40% { transform: translateX(6px) rotate(1deg); }
+            60% { transform: translateX(-4px); }
+            80% { transform: translateX(4px); }
+        }
+
+        .shake-door {
+            animation: gentleShake 0.45s ease-in-out;
+        }
+
+        /* Animation d'apparition des modales */
+        @keyframes modalPop {
+            0% { opacity: 0; transform: scale(0.92) translateY(12px); }
+            100% { opacity: 1; transform: scale(1) translateY(0); }
+        }
+
+        .animate-modal {
+            animation: modalPop 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        /* Halo aurore boréale (bleu canard & mauve) pour les cases disponibles */
+        @keyframes auroraPulse {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(45, 212, 191, 0.32); }
+            50% { box-shadow: 0 0 24px 4px rgba(192, 132, 252, 0.26); }
+        }
+
+        .door-available {
+            animation: auroraPulse 3.2s infinite;
+        }
+
+        /* Motif décoratif subtil sur les portes */
+        .door-pattern {
+            background-image: radial-gradient(rgba(45, 212, 191, 0.16) 1px, transparent 1px);
+            background-size: 14px 14px;
+        }
+
+        /* Scrollbar personnalisée */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #05070b;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #115e59;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #a855f7;
+        }
+    </style>
+</head>
+<body class="text-slate-100 font-sans antialiased selection:bg-canard-400 selection:text-obsidian-950">
+
+    <!-- Arrière-plan de flocons de neige animés -->
+    <canvas id="snow-canvas"></canvas>
+
+    <!-- Conteneur de notifications Toast (remplace alert()) -->
+    <div id="toast-container" class="fixed top-4 right-4 z-50 flex flex-col gap-2 max-w-sm w-full pointer-events-none px-4 sm:px-0"></div>
+
+    <!-- Conteneur Principal de l'Application -->
+    <div id="app" class="relative z-10 min-h-screen flex flex-col">
+        <!-- Le contenu dynamique est injecté ici par JavaScript -->
+    </div>
+
+    <!-- Modale Générique (Surprise du jour, Édition Admin, Export/Import) -->
+    <div id="modal-backdrop" class="fixed inset-0 z-40 bg-black/75 backdrop-blur-sm hidden items-center justify-center p-4 overflow-y-auto">
+        <div id="modal-content" class="glass-panel rounded-3xl max-w-xl w-full p-6 sm:p-8 relative animate-modal my-auto">
+            <!-- Contenu de la modale injecté dynamiquement -->
         </div>
     </div>
-</div>
 
-    <script src="script.js"></script>
+    <script>
+        /**
+         * ============================================================================
+         * ÉTAT GLOBAL & DONNÉES INITIALES DE L'APPLICATION
+         * ============================================================================
+         */
+        const appState = {
+            currentUser: null, // 'admin' | 'girlfriend' | null
+            soundEnabled: true,
+            activeAdminTab: 'days', // 'days' | 'settings' | 'backup'
+            openedDays: [], // Jours déjà ouverts pendant la session
+            
+            // Identifiants modifiables directement depuis le panneau Admin
+            credentials: {
+                adminUsername: 'admin',
+                adminPassword: 'admin',
+                girlUsername: 'célya',
+                girlPassword: 'célya'
+            },
+
+            // Paramètres généraux personnalisables
+            settings: {
+                calendarTitle: "Le Calendrier de l'Avent de Célya",
+                welcomeSubtitle: "25 jours de petites attentions, de mots doux et de surprises jusqu'à Noël ✨",
+                recipientName: "Célya",
+                // Modes de déverrouillage :
+                // 'real' = selon la vraie date de décembre
+                // 'unlocked' = toutes les cases ouvertes (pratique pour tester ou offrir d'un coup)
+                // 'simulated' = simuler un jour précis de décembre
+                unlockMode: 'real',
+                simulatedDay: 5
+            },
+
+            // Les 25 cases du calendrier
+            days: [
+                {
+                    day: 1,
+                    category: "💌 Mot doux",
+                    title: "Le début de notre magie de décembre",
+                    message: "Coucou mon cœur ❤️ Bienvenue dans ton calendrier de l'Avent rien qu'à toi. Chaque jour jusqu'à Noël, une petite surprise t'attend ici pour te rappeler à quel point je t'aime.",
+                    coupon: "Un énorme câlin dès qu'on se voit",
+                    imageUrl: "https://images.unsplash.com/photo-1512389142860-9c449e58a543?auto=format&fit=crop&w=800&q=80"
+                },
+                {
+                    day: 2,
+                    category: "☝️Fun fact",
+                    title: "Petit Fun-fact",
+                    message: "J'ai regarder + de 400 vidéos sur youtube et j'ai 24500min d'écoute sur spotify",
+                    coupon: "",
+                    imageUrl: ""
+                },
+                {
+                    day: 3,
+                    category: "❤️Petit mot",
+                    title: "Petit mots pour toi ma chérie",
+                    message: "Ma Célya, en ouvrant cette case de ton calendrier, je voulais simplement te rappeler à quel point je t'aime de tout mon cœur, sincèrement et profondément, à chaque instant. Tu es une fille tellement merveilleuse, si belle, douce, attentionnée et gentille, et chaque jour passé avec toi est un vrai cadeau. J'admire tout ce que tu es, ton sourire qui illumine mes journées, ta bienveillance et la place unique que tu occupes dans ma vie. Je sais aussi que tout n'est pas toujours facile et je veux que tu gardes bien en tête que je vois absolument tous les efforts que tu fais, même ceux qui te semblent petits ou invisibles, parce que je remarque ta force, ton courage et ta persévérance. Quoi qu'il arrive, quoi que tu traverses et quels que soient tes projets, je suis déjà fier de toi et je le serai toujours, sans aucune limite, parce que tu mérites vraiment le meilleur et que je serai toujours là pour te soutenir et t'aimer plus que tout❤️.",
+                    coupon: "Bon pour autant de je t'aime que tu le souhaite",
+                    imageUrl: ""
+                },
+                {
+                    day: 4,
+                    category: "✨ Compliment",
+                    title: "Ton sourire, mon soleil",
+                    message: "Il suffit d'un seul de tes sourires pour illuminer toute ma journée, même quand il fait gris dehors. Tu es d'une beauté incroyable, Célya, et te voir heureuse est vraiment ce que je préfère au monde ❤️.",
+                    coupon: "",
+                    imageUrl: ""
+                },
+                {
+                    day: 5,
+                    category: "💌 Mot doux",
+                    title: "Ma plus belle évidence",
+                    message: "Plus le temps passe et plus je réalise la chance immense que j'ai de t'avoir dans ma vie. Avec toi, tout paraît plus doux, plus simple et tellement plus beau. Je t'aime chaque jour un peu plus.",
+                    coupon: "",
+                    imageUrl: ""
+                },
+                {
+                    day: 6,
+                    category: "💖 Tendresse",
+                    title: "Douceur et bienveillance",
+                    message: "J'aime tellement ta façon d'être, ta sensibilité, ta gentillesse et cette douceur que tu dégages naturellement. Tu as un cœur en or, mon amour, et tu rends tout meilleur autour de toi rien qu'en étant toi.",
+                    coupon: "",
+                    imageUrl: ""
+                },
+                {
+                    day: 7,
+                    category: "🌟 Pensée du jour",
+                    title: "Toujours dans mes pensées",
+                    message: "Peu importe ce que je suis en train de faire dans ma journée, il y a toujours un moment où je pense à toi et où ça me met automatiquement le sourire aux lèvres. Tu es mon petit bonheur quotidien.",
+                    coupon: "",
+                    imageUrl: ""
+                },
+                {
+                    day: 8,
+                    category: "🥰 Mon cœur",
+                    title: "Ton rire que j'adore",
+                    message: "Ton rire est sans doute ma mélodie préférée sur Terre. Dès que je t'entends rire, tout le reste disparaît. J'ai envie de passer ma vie à te faire sourire et à t'entendre rire encore et encore.",
+                    coupon: "",
+                    imageUrl: ""
+                },
+                {
+                    day: 9,
+                    category: "💫 Fierté",
+                    title: "Tellement fier de toi",
+                    message: "N'oublie jamais à quel point tu es forte, brillante et capable de grandes choses. Même dans les moments où tu doutes un peu, moi je vois tout ce que tu accomplis et je suis tellement fier de la femme extraordinaire que tu es.",
+                    coupon: "",
+                    imageUrl: ""
+                },
+                {
+                    day: 10,
+                    category: "❤️ Pour toi",
+                    title: "Mon endroit préféré",
+                    message: "Mon endroit préféré au monde, ce sera toujours dans tes bras. J'ai tellement hâte de pouvoir te serrer fort contre moi et de ne plus te lâcher.",
+                    coupon: "",
+                    imageUrl: ""
+                },
+                {
+                    day: 11,
+                    category: "✨ Compliment",
+                    title: "Absolument magnifique",
+                    message: "Petit rappel du jour : tu es absolument magnifique, à l'extérieur comme à l'intérieur. Tes yeux, ton visage, ta voix, ta personnalité... tout chez toi me fait craquer autant qu'au premier jour.",
+                    coupon: "",
+                    imageUrl: ""
+                },
+                {
+                    day: 12,
+                    category: "💌 Mot doux",
+                    title: "Merci d'être toi",
+                    message: "Merci d'être si patiente, si attentionnée, si drôle et si vraie avec moi. Tu ne sais peut-être pas à quel point ta présence dans ma vie me fait du bien au quotidien, alors je te le dis aujourd'hui : merci pour tout, ma chérie.",
+                    coupon: "",
+                    imageUrl: ""
+                },
+                {
+                    day: 13,
+                    category: "🌙 Douceur",
+                    title: "Des milliers de souvenirs",
+                    message: "Quand je repense à nos moments ensemble, nos discussions tard le soir et nos fous rires, j'ai le cœur rempli de joie. Et le plus beau dans tout ça, c'est qu'il nous reste encore tellement de souvenirs à créer tous les deux.",
+                    coupon: "",
+                    imageUrl: ""
+                },
+                {
+                    day: 14,
+                    category: "💖 Tendresse",
+                    title: "Prends soin de toi",
+                    message: "Aujourd'hui, je veux juste te rappeler de prendre un petit moment pour toi, de souffler et de ne pas être trop dure avec toi-même. Tu fais déjà tellement bien les choses, mon amour. Je pense fort à toi.",
+                    coupon: "",
+                    imageUrl: ""
+                },
+                {
+                    day: 15,
+                    category: "🌟 Pensée du jour",
+                    title: "Une personne rare",
+                    message: "Des personnes comme toi, Célya, on n'en croise pas deux dans une vie. Tu es unique, précieuse et irremplaçable. Avoir ta confiance et ton amour est le plus beau privilège que je puisse avoir.",
+                    coupon: "",
+                    imageUrl: ""
+                },
+                {
+                    day: 16,
+                    category: "🥰 Mon cœur",
+                    title: "Chaque détail chez toi",
+                    message: "J'aime tes grands sourires comme tes petites moues, tes éclats de rire comme tes moments de calme, tes qualités et même tes petits défauts. C'est tout ton ensemble qui fait que je suis fou amoureux de toi.",
+                    coupon: "",
+                    imageUrl: ""
+                },
+                {
+                    day: 17,
+                    category: "❤️ Pour toi",
+                    title: "Mon rayon de soleil d'hiver",
+                    message: "Même en plein mois de décembre, quand il fait froid dehors, il suffit de penser à toi pour me réchauffer instantanément. Tu es vraiment mon rayon de soleil, ma Célya.",
+                    coupon: "",
+                    imageUrl: ""
+                },
+                {
+                    day: 18,
+                    category: "✨ Compliment",
+                    title: "Ton cœur immense",
+                    message: "Ce qui m'impressionne le plus chez toi, c'est la beauté de ton cœur et la façon dont tu te soucies des gens que tu aimes. Ta tendresse est une vraie force, ne change jamais.",
+                    coupon: "",
+                    imageUrl: ""
+                },
+                {
+                    day: 19,
+                    category: "💌 Mot doux",
+                    title: "À tes côtés pour tout",
+                    message: "Dans les beaux jours comme dans les journées plus compliquées, je veux que tu saches que je suis toujours dans ton équipe. Même quand on n'est pas au même endroit, tu peux compter sur moi à 100%, aujourd'hui et pour toujours.",
+                    coupon: "",
+                    imageUrl: ""
+                },
+                {
+                    day: 20,
+                    category: "💫 Évidence",
+                    title: "Mon plus beau choix",
+                    message: "Si je devais tout recommencer depuis le début, je te choisirais encore toi, sans la moindre hésitation, mille fois de suite. Être avec toi est ce qui me rend le plus heureux.",
+                    coupon: "",
+                    imageUrl: ""
+                },
+                {
+                    day: 21,
+                    category: "❄️ Hiver",
+                    title: "Douceur d'hiver",
+                    message: "Premier jour de l'hiver ! Savoir que c'est toi que j'aime suffit à rendre cette saison magnifique. Vivement nos prochains moments bien au chaud tous les deux ❤️.",
+                    coupon: "",
+                    imageUrl: ""
+                },
+                {
+                    day: 22,
+                    category: "💖 Tendresse",
+                    title: "Tu me rends meilleur",
+                    message: "À ton contact, j'ai envie d'être la meilleure version de moi-même. Tu m'inspires, tu m'apaises et tu m'apportes tellement d'amour que je me sens plus fort grâce à toi.",
+                    coupon: "",
+                    imageUrl: ""
+                },
+                {
+                    day: 23,
+                    category: "🌟 Impatience",
+                    title: "Mon plus beau cadeau",
+                    message: "Plus que deux petits jours avant Noël ! Honnêtement, je n'ai même pas besoin d'attendre les cadeaux sous le sapin, parce que mon plus beau cadeau de toute l'année, c'est déjà toi.",
+                    coupon: "",
+                    imageUrl: ""
+                },
+                {
+                    day: 24,
+                    category: "🎄 Réveillon",
+                    title: "Douce veille de Noël",
+                    message: "Joyeux réveillon, mon amour ❤️ Ce soir est rempli de magie, et pourtant rien n'est plus magique à mes yeux que toi. Passe une soirée merveilleuse, ma chérie, demain une grande déclaration t'attend...",
+                    coupon: "",
+                    imageUrl: ""
+                },
+                {
+                    day: 25,
+                    category: "🎁 Joyeux Noël • Grand Final",
+                    title: "Joyeux Noël mon amour, ma Célya ❤️🎄",
+                    message: "Joyeux Noël mon amour ❤️ En ce 25 décembre, pour la toute dernière case de ton calendrier, je voulais prendre le temps de t'écrire tout ce que j'ai sur le cœur, sans retenue. Cette année passée avec toi a tout simplement été incroyable, magique et inoubliable du début à la fin. Chaque moment partagé ensemble, chaque fou rire, chaque appel, chaque discussion tard le soir, chaque regard complice, chaque retrouvaille et même les petits instants tout simples du quotidien sont devenus mes plus beaux souvenirs grâce à toi. Même avec la distance entre nous, notre lien n'a fait que grandir et devenir encore plus fort. Tu es une femme absolument extraordinaire, exceptionnelle et tellement rare. Tu es incroyablement belle, rayonnante, douce, drôle, intelligente, attentionnée, patiente, courageuse et généreuse ; tu as un cœur immense et une bienveillance qui me touchent profondément chaque jour. Ton sourire a le pouvoir de tout illuminer, ton rire est le plus beau son du monde et ta présence dans ma vie suffit à me rendre heureux et apaisé. Je suis tellement admiratif de la personne que tu es, de ta force, de ta sensibilité et de tout l'amour que tu donnes sans compter. Je ne te remercierai jamais assez pour toute la joie et la lumière que tu apportes dans ma vie, ni pour le bonheur immense que j'ai de t'avoir à mes côtés. Tu es ma plus belle rencontre, ma fierté, mon refuge et mon plus beau cadeau. Je t'aime de tout mon cœur, sincèrement, passionnément et infiniment plus que tous les mots ne pourront jamais le dire, et j'ai tellement hâte de vivre encore des milliers d'autres souvenirs, de rires et d'années incroyables avec toi. Joyeux Noël ma Célya, je t'aime plus que tout au monde ❤️🎄✨",
+                    coupon: "",
+                    imageUrl: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?auto=format&fit=crop&w=800&q=80"
+                }
+            ]
+        };
+
+        /**
+         * ============================================================================
+         * SYNTHÉTISEUR AUDIO FÉERIQUE (Tone.js)
+         * ============================================================================
+         */
+        let chimeSynth = null;
+        let sleighBellGain = null;
+        let sleighJingleSynth = null;
+        let sleighSparkleSynth = null;
+
+        async function playMagicSound(type = 'open') {
+            if (!appState.soundEnabled) return;
+            try {
+                if (typeof Tone !== 'undefined') {
+                    if (Tone.context.state !== 'running') {
+                        await Tone.start();
+                    }
+                    if (!chimeSynth) {
+                        chimeSynth = new Tone.PolySynth(Tone.Synth, {
+                            oscillator: { type: 'sine' },
+                            envelope: { attack: 0.02, decay: 0.4, sustain: 0.1, release: 1.2 }
+                        }).toDestination();
+                        chimeSynth.volume.value = -10;
+                    }
+                    const now = Tone.now();
+                    if (type === 'open') {
+                        // Arpège cristallin de Noël
+                        chimeSynth.triggerAttackRelease("C5", "8n", now);
+                        chimeSynth.triggerAttackRelease("E5", "8n", now + 0.08);
+                        chimeSynth.triggerAttackRelease("G5", "8n", now + 0.16);
+                        chimeSynth.triggerAttackRelease("B5", "4n", now + 0.24);
+                    } else if (type === 'locked') {
+                        chimeSynth.triggerAttackRelease("E4", "16n", now);
+                        chimeSynth.triggerAttackRelease("C4", "8n", now + 0.08);
+                    } else if (type === 'login') {
+                        // Clochettes & grelots de Noël avec atténuation douce sur 3 secondes
+                        if (!sleighBellGain) {
+                            sleighBellGain = new Tone.Gain(0.85).toDestination();
+
+                            // Filtre haute fréquence pour le tintement métallique des grelots
+                            const jingleFilter = new Tone.Filter({
+                                frequency: 5200,
+                                type: 'highpass',
+                                rolloff: -24
+                            }).connect(sleighBellGain);
+
+                            sleighJingleSynth = new Tone.NoiseSynth({
+                                noise: { type: 'white' },
+                                envelope: {
+                                    attack: 0.005,
+                                    decay: 0.15,
+                                    sustain: 0,
+                                    release: 0.12
+                                }
+                            }).connect(jingleFilter);
+                            sleighJingleSynth.volume.value = -5;
+
+                            // Clochettes cristallines aiguës (harmoniques métalliques FM)
+                            sleighSparkleSynth = new Tone.PolySynth(Tone.FMSynth, {
+                                harmonicity: 5.1,
+                                modulationIndex: 14,
+                                oscillator: { type: 'sine' },
+                                envelope: {
+                                    attack: 0.005,
+                                    decay: 0.7,
+                                    sustain: 0,
+                                    release: 0.85
+                                },
+                                modulation: { type: 'triangle' },
+                                modulationEnvelope: {
+                                    attack: 0.002,
+                                    decay: 0.25,
+                                    sustain: 0,
+                                    release: 0.2
+                                }
+                            }).connect(sleighBellGain);
+                            sleighSparkleSynth.volume.value = -11;
+                        }
+
+                        // Enveloppe générale qui s'atténue progressivement sur 3 secondes
+                        sleighBellGain.gain.cancelScheduledValues(now);
+                        sleighBellGain.gain.setValueAtTime(0.85, now);
+                        sleighBellGain.gain.exponentialRampToValueAtTime(0.0001, now + 3.0);
+
+                        // Rythme de grelots de traîneau ("jing-jing-jing...") sur 3 secondes
+                        const jinglePattern = [
+                            { t: 0.00, v: 0.95 }, { t: 0.14, v: 0.85 }, { t: 0.28, v: 1.00 },
+                            { t: 0.54, v: 0.85 }, { t: 0.68, v: 0.75 }, { t: 0.82, v: 0.90 },
+                            { t: 1.10, v: 0.75 }, { t: 1.25, v: 0.65 }, { t: 1.40, v: 0.75 },
+                            { t: 1.72, v: 0.60 }, { t: 1.90, v: 0.50 },
+                            { t: 2.22, v: 0.40 }, { t: 2.55, v: 0.28 }
+                        ];
+
+                        jinglePattern.forEach(hit => {
+                            sleighJingleSynth.triggerAttackRelease("16n", now + hit.t, hit.v);
+                        });
+
+                        // Notes de clochettes scintillantes qui accompagnent les grelots
+                        const bellNotes = [
+                            { note: "G6", t: 0.00, v: 0.80 },
+                            { note: "B6", t: 0.14, v: 0.70 },
+                            { note: "D7", t: 0.28, v: 0.90 },
+                            { note: "E7", t: 0.54, v: 0.75 },
+                            { note: "D7", t: 0.82, v: 0.70 },
+                            { note: "B6", t: 1.10, v: 0.60 },
+                            { note: "G6", t: 1.40, v: 0.55 },
+                            { note: "D7", t: 1.72, v: 0.45 },
+                            { note: "B6", t: 2.22, v: 0.32 }
+                        ];
+
+                        bellNotes.forEach(b => {
+                            sleighSparkleSynth.triggerAttackRelease(b.note, "8n", now + b.t, b.v);
+                        });
+                    }
+                }
+            } catch (e) {
+                // Ignorer silencieusement si l'audio est bloqué par le navigateur
+            }
+        }
+
+        /**
+         * ============================================================================
+         * SYSTÈME DE NOTIFICATIONS TOAST & MODALES (Zéro alert/confirm)
+         * ============================================================================
+         */
+        function showToast(message, type = 'info') {
+            const container = document.getElementById('toast-container');
+            const toast = document.createElement('div');
+            
+            const styles = {
+                info: 'bg-obsidian-900/95 border-canard-400/50 text-canard-300',
+                success: 'bg-teal-950/95 border-emerald-400/50 text-emerald-200',
+                error: 'bg-rose-950/95 border-rose-400/60 text-rose-200',
+                love: 'bg-mauve-950/95 border-mauve-400/60 text-mauve-200'
+            };
+
+            const icons = {
+                info: 'fa-sparkles text-canard-400',
+                success: 'fa-check-circle text-emerald-400',
+                error: 'fa-circle-exclamation text-rose-400',
+                love: 'fa-heart text-mauve-400'
+            };
+
+            toast.className = `pointer-events-auto flex items-center gap-3 px-4 py-3.5 rounded-2xl border backdrop-blur-md shadow-xl transition-all duration-300 transform translate-y-0 opacity-100 ${styles[type] || styles.info}`;
+            toast.innerHTML = `
+                <i class="fa-solid ${icons[type] || icons.info} text-lg shrink-0"></i>
+                <p class="text-sm font-medium leading-snug">${escapeHtml(message)}</p>
+            `;
+
+            container.appendChild(toast);
+
+            setTimeout(() => {
+                toast.classList.add('opacity-0', '-translate-y-2');
+                setTimeout(() => toast.remove(), 300);
+            }, 3400);
+        }
+
+        function openModal(htmlContent) {
+            const backdrop = document.getElementById('modal-backdrop');
+            const content = document.getElementById('modal-content');
+            if (!backdrop || !content) return;
+
+            content.innerHTML = htmlContent;
+            backdrop.classList.remove('hidden');
+            backdrop.classList.add('flex');
+
+            backdrop.onclick = (e) => {
+                if (e.target === backdrop) {
+                    closeModal();
+                }
+            };
+        }
+
+        function closeModal() {
+            const backdrop = document.getElementById('modal-backdrop');
+            if (!backdrop) return;
+            backdrop.classList.add('hidden');
+            backdrop.classList.remove('flex');
+        }
+
+        /**
+         * ============================================================================
+         * FONCTIONS UTILITAIRES, SÉCURITÉ & LOGIQUE DE DATES
+         * ============================================================================
+         */
+        function escapeHtml(value) {
+            if (value === null || value === undefined) return '';
+            return String(value)
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#039;');
+        }
+
+        function isDayUnlocked(dayNumber) {
+            const mode = appState.settings.unlockMode;
+            if (mode === 'unlocked') return true;
+            if (mode === 'simulated') {
+                return dayNumber <= (Number(appState.settings.simulatedDay) || 1);
+            }
+
+            // Mode 'real' : selon la date réelle de décembre
+            const now = new Date();
+            const month = now.getMonth(); // 11 = Décembre
+            const date = now.getDate();
+
+            if (month === 11) {
+                return dayNumber <= date;
+            }
+            return false;
+        }
+
+        function getUnlockStatusLabel() {
+            const mode = appState.settings.unlockMode;
+            if (mode === 'unlocked') {
+                return "Mode aperçu : toutes les cases débloquées";
+            }
+            if (mode === 'simulated') {
+                return `Simulation : ${appState.settings.simulatedDay} décembre`;
+            }
+            const now = new Date();
+            if (now.getMonth() === 11) {
+                return `Aujourd'hui : ${now.getDate()} décembre`;
+            }
+            return "Ouverture progressive dès le 1er décembre";
+        }
+
+        /**
+         * ============================================================================
+         * AUTHENTIFICATION & CONTRÔLES UTILISATEUR
+         * ============================================================================
+         */
+        function handleLogin(event) {
+            event.preventDefault();
+            const usernameInput = document.getElementById('login-username');
+            const passwordInput = document.getElementById('login-password');
+            if (!usernameInput || !passwordInput) return;
+
+            const enteredUser = usernameInput.value.trim().toLowerCase();
+            const enteredPass = passwordInput.value.trim();
+
+            const adminUser = appState.credentials.adminUsername.trim().toLowerCase();
+            const adminPass = appState.credentials.adminPassword.trim();
+            const girlUser = appState.credentials.girlUsername.trim().toLowerCase();
+            const girlPass = appState.credentials.girlPassword.trim();
+
+            if (enteredUser === adminUser && enteredPass === adminPass) {
+                appState.currentUser = 'admin';
+                adminPreviewMode = false;
+                playMagicSound('login');
+                renderApp();
+                showToast("Bienvenue dans ton atelier Admin !", "success");
+            } else if (enteredUser === girlUser && enteredPass === girlPass) {
+                appState.currentUser = 'girlfriend';
+                playMagicSound('login');
+                renderApp();
+                showToast(`Coucou ${appState.settings.recipientName} ❤️ Bienvenue dans ton calendrier !`, "love");
+            } else {
+                playMagicSound('locked');
+                const loginCard = document.getElementById('login-card');
+                if (loginCard) {
+                    loginCard.classList.remove('shake-door');
+                    void loginCard.offsetWidth;
+                    loginCard.classList.add('shake-door');
+                }
+                showToast("Identifiant ou mot de passe incorrect.", "error");
+            }
+        }
+
+        function handleLogout() {
+            appState.currentUser = null;
+            adminPreviewMode = false;
+            closeModal();
+            renderApp();
+            showToast("Tu as bien été déconnecté(e).", "info");
+        }
+
+        function togglePasswordVisibility() {
+            const passwordInput = document.getElementById('login-password');
+            const eyeIcon = document.getElementById('eye-icon');
+            if (!passwordInput || !eyeIcon) return;
+
+            if (passwordInput.type === 'password') {
+                passwordInput.type = 'text';
+                eyeIcon.classList.remove('fa-eye');
+                eyeIcon.classList.add('fa-eye-slash');
+            } else {
+                passwordInput.type = 'password';
+                eyeIcon.classList.remove('fa-eye-slash');
+                eyeIcon.classList.add('fa-eye');
+            }
+        }
+
+        function toggleSound() {
+            appState.soundEnabled = !appState.soundEnabled;
+            renderApp();
+            showToast(appState.soundEnabled ? "Sons féeriques activés 🔔" : "Sons coupés 🔇", "info");
+        }
+
+        /**
+         * ============================================================================
+         * VUE 1 : INTERFACE DE CONNEXION
+         * ============================================================================
+         */
+        function renderLoginView() {
+            return `
+                <div class="flex-1 flex items-center justify-center p-4 sm:p-6">
+                    <div id="login-card" class="glass-panel rounded-3xl max-w-md w-full p-7 sm:p-10 relative overflow-hidden">
+                        <!-- Halos lumineux bleu canard & mauve -->
+                        <div class="absolute -top-20 -right-20 w-48 h-48 bg-canard-500/20 rounded-full blur-3xl pointer-events-none"></div>
+                        <div class="absolute -bottom-20 -left-20 w-48 h-48 bg-mauve-500/20 rounded-full blur-3xl pointer-events-none"></div>
+
+                        <div class="text-center mb-8">
+                            <div class="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-gradient-to-br from-canard-400 via-blue-500 to-mauve-500 text-obsidian-950 shadow-lg shadow-canard-500/25 mb-4">
+                                <i class="fa-solid fa-gift text-2xl"></i>
+                            </div>
+                            <h1 class="font-serif text-3xl sm:text-4xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-canard-300 via-sky-200 to-mauve-300 tracking-tight">
+                                Calendrier de l'Avent
+                            </h1>
+                            <p class="text-sky-200/75 text-sm mt-2">
+                                Espace privé • Connecte-toi pour découvrir tes surprises ✨
+                            </p>
+                        </div>
+
+                        <form onsubmit="handleLogin(event)" class="space-y-5">
+                            <div>
+                                <label for="login-username" class="block text-xs font-semibold uppercase tracking-wider text-canard-300/90 mb-2">
+                                    Nom d'utilisateur
+                                </label>
+                                <div class="relative">
+                                    <span class="absolute inset-y-0 left-0 pl-4 flex items-center text-sky-300/60">
+                                        <i class="fa-solid fa-user"></i>
+                                    </span>
+                                    <input 
+                                        type="text" 
+                                        id="login-username" 
+                                        required
+                                        autocomplete="username"
+                                        placeholder="Entre ton prénom ou identifiant..."
+                                        class="w-full pl-11 pr-4 py-3.5 rounded-2xl bg-obsidian-950/85 border border-canard-400/25 text-slate-100 placeholder-sky-200/35 focus:outline-none focus:border-canard-400 focus:ring-2 focus:ring-canard-400/20 transition"
+                                    >
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="login-password" class="block text-xs font-semibold uppercase tracking-wider text-canard-300/90 mb-2">
+                                    Mot de passe
+                                </label>
+                                <div class="relative">
+                                    <span class="absolute inset-y-0 left-0 pl-4 flex items-center text-sky-300/60">
+                                        <i class="fa-solid fa-lock"></i>
+                                    </span>
+                                    <input 
+                                        type="password" 
+                                        id="login-password" 
+                                        required
+                                        autocomplete="current-password"
+                                        placeholder="••••••••"
+                                        class="w-full pl-11 pr-12 py-3.5 rounded-2xl bg-obsidian-950/85 border border-canard-400/25 text-slate-100 placeholder-sky-200/35 focus:outline-none focus:border-canard-400 focus:ring-2 focus:ring-canard-400/20 transition"
+                                    >
+                                    <button 
+                                        type="button" 
+                                        onclick="togglePasswordVisibility()"
+                                        aria-label="Afficher le mot de passe"
+                                        class="absolute inset-y-0 right-0 pr-4 flex items-center text-sky-300/60 hover:text-canard-300 transition"
+                                    >
+                                        <i id="eye-icon" class="fa-solid fa-eye"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <button 
+                                type="submit"
+                                class="w-full py-3.5 px-6 rounded-2xl bg-gradient-to-r from-canard-400 via-blue-500 to-mauve-500 hover:from-canard-300 hover:via-blue-400 hover:to-mauve-400 text-obsidian-950 font-bold text-base shadow-lg shadow-canard-500/25 transform active:scale-[0.98] transition flex items-center justify-center gap-2 cursor-pointer"
+                            >
+                                <span>Ouvrir le calendrier</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </form>
+
+                        <!-- Signature personnalisée -->
+                        <div class="mt-7 pt-5 border-t border-canard-400/15 text-center">
+                            <p class="text-xs text-sky-200/55">
+                                Fait avec amour pour <span class="text-mauve-300 font-medium">${escapeHtml(appState.settings.recipientName)}</span> 💙
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        /**
+         * ============================================================================
+         * VUE 2 : CALENDRIER DE L'AVENT DE CÉLYA (EXPÉRIENCE ROMANTIQUE)
+         * ============================================================================
+         */
+        function handleDoorClick(dayNumber) {
+            const unlocked = isDayUnlocked(dayNumber);
+            const doorEl = document.getElementById(`door-${dayNumber}`);
+
+            if (!unlocked) {
+                playMagicSound('locked');
+                if (doorEl) {
+                    doorEl.classList.remove('shake-door');
+                    void doorEl.offsetWidth;
+                    doorEl.classList.add('shake-door');
+                }
+                showToast(`Patience mon cœur ❤️ La case n°${dayNumber} s'ouvrira le ${dayNumber} décembre !`, "love");
+                return;
+            }
+
+            // Débloqué ! On marque le jour comme ouvert
+            if (!appState.openedDays.includes(dayNumber)) {
+                appState.openedDays.push(dayNumber);
+            }
+            playMagicSound('open');
+            renderApp();
+            openSurpriseModal(dayNumber);
+        }
+
+        function openSurpriseModal(dayNumber) {
+            const dayData = appState.days.find(d => d.day === dayNumber);
+            if (!dayData) return;
+
+            const hasImage = dayData.imageUrl && dayData.imageUrl.trim() !== '';
+            const hasCoupon = dayData.coupon && dayData.coupon.trim() !== '';
+
+            openModal(`
+                <div class="text-center">
+                    <!-- En-tête de la surprise -->
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-xs font-semibold bg-canard-500/20 text-canard-300 border border-canard-400/35">
+                            ${escapeHtml(dayData.category || '✨ Surprise')}
+                        </span>
+                        <button onclick="closeModal()" class="w-9 h-9 rounded-full bg-obsidian-950/80 hover:bg-mauve-500/25 text-sky-200 hover:text-white flex items-center justify-center transition cursor-pointer">
+                            <i class="fa-solid fa-xmark"></i>
+                        </button>
+                    </div>
+
+                    <!-- Numéro du jour -->
+                    <div class="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-gradient-to-br from-canard-400 via-blue-500 to-mauve-500 text-obsidian-950 font-serif font-bold text-2xl shadow-lg shadow-canard-500/20 mb-3">
+                        ${dayData.day}
+                    </div>
+                    <p class="text-xs uppercase tracking-widest text-canard-300/80 font-semibold mb-1">
+                        ${dayData.day} Décembre
+                    </p>
+
+                    <h2 class="font-serif text-2xl sm:text-3xl font-bold text-white mb-4 leading-snug">
+                        ${escapeHtml(dayData.title)}
+                    </h2>
+
+                    <!-- Image optionnelle avec fallback sécurisé -->
+                    ${hasImage ? `
+                        <div class="mb-5 rounded-2xl overflow-hidden border border-canard-400/30 shadow-lg bg-obsidian-950">
+                            <img 
+                                src="${escapeHtml(dayData.imageUrl)}" 
+                                alt="${escapeHtml(dayData.title)}"
+                                onerror="this.onerror=null;this.src='https://placehold.co/600x340/0a0f18/5eead4?text=Surprise+de+Noël+💙';"
+                                class="w-full h-52 sm:h-60 object-cover"
+                            >
+                        </div>
+                    ` : ''}
+
+                    <!-- Message d'amour -->
+                    <div class="bg-obsidian-950/75 border border-mauve-400/20 rounded-2xl p-5 mb-5 text-left">
+                        <p class="text-slate-100 text-base leading-relaxed whitespace-pre-line">
+                            ${escapeHtml(dayData.message)}
+                        </p>
+                    </div>
+
+                    <!-- Bon cadeau / Coupon interactif -->
+                    ${hasCoupon ? `
+                        <div class="relative bg-gradient-to-r from-canard-500/15 via-blue-500/15 to-mauve-500/20 border-2 border-dashed border-mauve-400/60 rounded-2xl p-4 mb-6">
+                            <div class="text-xs uppercase tracking-wider text-canard-300 font-bold mb-1 flex items-center justify-center gap-1.5">
+                                <i class="fa-solid fa-ticket"></i>
+                                <span>Bon Spécial à Utiliser</span>
+                            </div>
+                            <p class="font-serif text-lg font-semibold text-white">
+                                ${escapeHtml(dayData.coupon)}
+                            </p>
+                        </div>
+                    ` : ''}
+
+                    <button 
+                        onclick="closeModal()"
+                        class="w-full py-3.5 px-6 rounded-2xl bg-gradient-to-r from-canard-400 via-blue-500 to-mauve-500 hover:from-canard-300 hover:to-mauve-400 text-obsidian-950 font-bold shadow-lg transition cursor-pointer"
+                    >
+                        Fermer avec le sourire 💙
+                    </button>
+                </div>
+            `);
+        }
+
+        function renderGirlfriendView() {
+            const totalUnlocked = appState.days.filter(d => isDayUnlocked(d.day)).length;
+            const isFromAdminPreview = appState.currentUser === 'admin';
+
+            return `
+                <!-- Barre de navigation supérieure -->
+                <header class="sticky top-0 z-30 glass-panel border-b border-canard-400/20 px-4 sm:px-8 py-3.5">
+                    <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-3">
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-canard-400 via-blue-500 to-mauve-500 text-obsidian-950 flex items-center justify-center font-bold shadow">
+                                <i class="fa-solid fa-heart"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs text-canard-300/85 block font-medium">Pour ${escapeHtml(appState.settings.recipientName)}</span>
+                                <span class="font-serif font-bold text-base sm:text-lg text-white leading-none">
+                                    ${totalUnlocked} / ${appState.days.length} cases accessibles
+                                </span>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center gap-2 sm:gap-3">
+                            ${isFromAdminPreview ? `
+                                <button 
+                                    onclick="switchBackToAdmin()"
+                                    class="px-3.5 py-2 rounded-xl bg-canard-400 text-obsidian-950 text-xs sm:text-sm font-bold hover:bg-canard-300 transition flex items-center gap-1.5 cursor-pointer"
+                                >
+                                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                                    <span>Retour Admin</span>
+                                </button>
+                            ` : ''}
+
+                            <button 
+                                onclick="toggleSound()"
+                                title="Activer/Couper le son"
+                                class="w-10 h-10 rounded-xl bg-obsidian-950/80 border border-canard-400/25 text-canard-300 hover:border-canard-400 flex items-center justify-center transition cursor-pointer"
+                            >
+                                <i class="fa-solid ${appState.soundEnabled ? 'fa-volume-high' : 'fa-volume-xmark'}"></i>
+                            </button>
+
+                            <button 
+                                onclick="handleLogout()"
+                                class="px-3.5 py-2 rounded-xl bg-obsidian-950/80 border border-mauve-400/30 text-mauve-200 hover:text-white hover:border-mauve-400 text-xs sm:text-sm font-medium transition flex items-center gap-2 cursor-pointer"
+                            >
+                                <i class="fa-solid fa-right-from-bracket"></i>
+                                <span class="hidden sm:inline">Déconnexion</span>
+                            </button>
+                        </div>
+                    </div>
+                </header>
+
+                <!-- En-tête héroïque -->
+                <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-8 sm:py-12">
+                    <div class="text-center max-w-2xl mx-auto mb-10 sm:mb-12">
+                        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-canard-500/15 border border-canard-400/35 text-canard-300 text-xs font-semibold mb-4">
+                            <i class="fa-solid fa-snowflake animate-spin" style="animation-duration: 10s;"></i>
+                            <span>${escapeHtml(getUnlockStatusLabel())}</span>
+                        </div>
+                        <h1 class="font-serif text-3xl sm:text-5xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-canard-300 via-sky-200 to-mauve-300 mb-4 leading-tight">
+                            ${escapeHtml(appState.settings.calendarTitle)}
+                        </h1>
+                        <p class="text-sky-100/80 text-sm sm:text-base leading-relaxed">
+                            ${escapeHtml(appState.settings.welcomeSubtitle)}
+                        </p>
+                    </div>
+
+                    <!-- Grille des 25 cases -->
+                    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3.5 sm:gap-5">
+                        ${appState.days.map(dayObj => {
+                            const unlocked = isDayUnlocked(dayObj.day);
+                            const isOpened = appState.openedDays.includes(dayObj.day);
+                            const isFinalDay = dayObj.day === 25;
+
+                            let cardClasses = "advent-door rounded-3xl p-4 sm:p-5 flex flex-col items-center justify-between min-h-[155px] sm:min-h-[175px] cursor-pointer select-none border ";
+                            
+                            if (!unlocked) {
+                                cardClasses += "door-locked bg-obsidian-950/75 border-sky-200/10 opacity-75";
+                            } else if (isOpened) {
+                                cardClasses += "bg-gradient-to-br from-obsidian-800/95 via-canard-900/40 to-mauve-950/80 border-canard-400/50";
+                            } else {
+                                cardClasses += "door-available door-pattern bg-gradient-to-br from-canard-800/70 via-blue-950/80 to-mauve-950/90 border-canard-400/65";
+                            }
+
+                            if (isFinalDay) {
+                                cardClasses += " col-span-full ring-2 ring-mauve-400/75 min-h-[145px] sm:min-h-[160px]";
+                            }
+
+                            return `
+                                <div id="door-${dayObj.day}" onclick="handleDoorClick(${dayObj.day})" class="${cardClasses}">
+                                    <!-- Haut de la porte -->
+                                    <div class="w-full flex items-center justify-between text-xs">
+                                        <span class="text-canard-300/80 font-medium">Déc.</span>
+                                        ${!unlocked 
+                                            ? `<span class="w-7 h-7 rounded-full bg-obsidian-950/90 text-sky-300/40 flex items-center justify-center"><i class="fa-solid fa-lock text-xs"></i></span>`
+                                            : isOpened
+                                                ? `<span class="px-2 py-0.5 rounded-full bg-canard-500/20 text-canard-300 text-[10px] font-semibold border border-canard-400/35">Ouvert ✓</span>`
+                                                : `<span class="px-2 py-0.5 rounded-full bg-gradient-to-r from-canard-400 to-mauve-400 text-obsidian-950 text-[10px] font-bold animate-pulse">À ouvrir !</span>`
+                                        }
+                                    </div>
+
+                                    <!-- Numéro central -->
+                                    <div class="my-2 text-center">
+                                        <span class="font-serif text-4xl sm:text-5xl font-bold ${unlocked ? 'text-transparent bg-clip-text bg-gradient-to-b from-white via-canard-200 to-mauve-300' : 'text-sky-200/25'}">
+                                            ${dayObj.day}
+                                        </span>
+                                    </div>
+
+                                    <!-- Bas de la porte -->
+                                    <div class="w-full text-center">
+                                        ${!unlocked 
+                                            ? `<p class="text-[11px] text-sky-300/40 font-medium">Bientôt...</p>`
+                                            : `<p class="text-xs text-slate-100/90 font-medium line-clamp-1">${escapeHtml(dayObj.title)}</p>`
+                                        }
+                                    </div>
+                                </div>
+                            `;
+                        }).join('')}
+                    </div>
+                </main>
+            `;
+        }
+
+        /**
+         * ============================================================================
+         * VUE 3 : PANNEAU D'ADMINISTRATION (POUR PERSONNALISER TOUT LE CALENDRIER)
+         * ============================================================================
+         */
+        let adminPreviewMode = false;
+
+        function previewAsGirlfriend() {
+            adminPreviewMode = true;
+            renderApp();
+        }
+
+        function switchBackToAdmin() {
+            adminPreviewMode = false;
+            renderApp();
+        }
+
+        function setAdminTab(tab) {
+            appState.activeAdminTab = tab;
+            renderApp();
+        }
+
+        function openEditDayModal(dayNumber) {
+            const dayObj = appState.days.find(d => d.day === dayNumber);
+            if (!dayObj) return;
+
+            openModal(`
+                <div>
+                    <div class="flex items-center justify-between mb-5">
+                        <div class="flex items-center gap-3">
+                            <span class="w-10 h-10 rounded-xl bg-gradient-to-br from-canard-400 to-mauve-500 text-obsidian-950 font-serif font-bold text-xl flex items-center justify-center">
+                                ${dayObj.day}
+                            </span>
+                            <div>
+                                <h3 class="font-serif text-xl font-bold text-white">Modifier le ${dayObj.day} Décembre</h3>
+                                <p class="text-xs text-sky-200/70">Personnalise la surprise de ${escapeHtml(appState.settings.recipientName)}</p>
+                            </div>
+                        </div>
+                        <button onclick="closeModal()" class="w-9 h-9 rounded-full bg-obsidian-950/80 text-sky-200 hover:text-white flex items-center justify-center cursor-pointer">
+                            <i class="fa-solid fa-xmark"></i>
+                        </button>
+                    </div>
+
+                    <form onsubmit="saveDayEdit(event, ${dayObj.day})" class="space-y-4">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-semibold text-canard-300 uppercase mb-1.5">Catégorie / Badge</label>
+                                <input 
+                                    type="text" 
+                                    id="edit-category" 
+                                    value="${escapeHtml(dayObj.category)}"
+                                    placeholder="Ex: 💌 Mot doux, 🎟️ Bon cadeau..."
+                                    class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian-950/85 border border-canard-400/25 text-sm text-white focus:outline-none focus:border-canard-400"
+                                >
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-canard-300 uppercase mb-1.5">Titre de la surprise</label>
+                                <input 
+                                    type="text" 
+                                    id="edit-title" 
+                                    required
+                                    value="${escapeHtml(dayObj.title)}"
+                                    placeholder="Titre affiché à l'ouverture"
+                                    class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian-950/85 border border-canard-400/25 text-sm text-white focus:outline-none focus:border-canard-400"
+                                >
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-semibold text-canard-300 uppercase mb-1.5">Message d'amour / Texte</label>
+                            <textarea 
+                                id="edit-message" 
+                                rows="4" 
+                                required
+                                placeholder="Écris ton message personnalisé ici..."
+                                class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian-950/85 border border-canard-400/25 text-sm text-white focus:outline-none focus:border-canard-400"
+                            >${escapeHtml(dayObj.message)}</textarea>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-semibold text-canard-300 uppercase mb-1.5">Bon cadeau / Coupon (Optionnel)</label>
+                            <input 
+                                type="text" 
+                                id="edit-coupon" 
+                                value="${escapeHtml(dayObj.coupon)}"
+                                placeholder="Ex: Bon pour un massage de 30 min (laisser vide si aucun)"
+                                class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian-950/85 border border-canard-400/25 text-sm text-white focus:outline-none focus:border-canard-400"
+                            >
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-semibold text-canard-300 uppercase mb-1.5">URL d'une photo souvenir (Optionnel)</label>
+                            <input 
+                                type="url" 
+                                id="edit-image" 
+                                value="${escapeHtml(dayObj.imageUrl)}"
+                                placeholder="https://..."
+                                class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian-950/85 border border-canard-400/25 text-sm text-white focus:outline-none focus:border-canard-400"
+                            >
+                        </div>
+
+                        <div class="flex items-center justify-end gap-3 pt-3 border-t border-canard-400/15">
+                            <button type="button" onclick="closeModal()" class="px-4 py-2.5 rounded-xl bg-obsidian-950 text-sky-200 text-sm font-medium hover:text-white cursor-pointer">
+                                Annuler
+                            </button>
+                            <button type="submit" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-canard-400 via-blue-500 to-mauve-500 text-obsidian-950 text-sm font-bold shadow hover:from-canard-300 hover:to-mauve-400 cursor-pointer">
+                                Enregistrer la case ${dayObj.day}
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            `);
+        }
+
+        function saveDayEdit(event, dayNumber) {
+            event.preventDefault();
+            const dayObj = appState.days.find(d => d.day === dayNumber);
+            if (!dayObj) return;
+
+            dayObj.category = document.getElementById('edit-category').value.trim() || '✨ Surprise';
+            dayObj.title = document.getElementById('edit-title').value.trim();
+            dayObj.message = document.getElementById('edit-message').value.trim();
+            dayObj.coupon = document.getElementById('edit-coupon').value.trim();
+            dayObj.imageUrl = document.getElementById('edit-image').value.trim();
+
+            closeModal();
+            renderApp();
+            showToast(`La case n°${dayNumber} a bien été mise à jour !`, "success");
+        }
+
+        function saveGeneralSettings(event) {
+            event.preventDefault();
+            appState.settings.calendarTitle = document.getElementById('set-title').value.trim();
+            appState.settings.welcomeSubtitle = document.getElementById('set-subtitle').value.trim();
+            appState.settings.recipientName = document.getElementById('set-recipient').value.trim() || 'Célya';
+            appState.settings.unlockMode = document.getElementById('set-unlock-mode').value;
+            appState.settings.simulatedDay = Number(document.getElementById('set-sim-day').value) || 1;
+
+            appState.credentials.girlUsername = document.getElementById('set-girl-user').value.trim() || 'célya';
+            appState.credentials.girlPassword = document.getElementById('set-girl-pass').value.trim() || 'célya';
+            appState.credentials.adminUsername = document.getElementById('set-admin-user').value.trim() || 'admin';
+            appState.credentials.adminPassword = document.getElementById('set-admin-pass').value.trim() || 'admin';
+
+            renderApp();
+            showToast("Paramètres et identifiants enregistrés !", "success");
+        }
+
+        function copyConfigToClipboard() {
+            const exportPayload = JSON.stringify({
+                credentials: appState.credentials,
+                settings: appState.settings,
+                days: appState.days
+            }, null, 2);
+
+            const textarea = document.getElementById('export-json-area');
+            if (textarea) {
+                textarea.value = exportPayload;
+                textarea.select();
+                textarea.setSelectionRange(0, 99999);
+                try {
+                    document.execCommand('copy');
+                    showToast("Configuration copiée dans le presse-papiers !", "success");
+                } catch (err) {
+                    showToast("Sélectionne le texte manuellement pour le copier.", "info");
+                }
+            }
+        }
+
+        function importConfigFromJson() {
+            const textarea = document.getElementById('import-json-area');
+            if (!textarea || !textarea.value.trim()) {
+                showToast("Colle d'abord une sauvegarde JSON valide.", "error");
+                return;
+            }
+            try {
+                const parsed = JSON.parse(textarea.value.trim());
+                if (parsed.days && Array.isArray(parsed.days) && (parsed.days.length === 24 || parsed.days.length === 25)) {
+                    appState.days = parsed.days;
+                }
+                if (parsed.settings) {
+                    appState.settings = { ...appState.settings, ...parsed.settings };
+                }
+                if (parsed.credentials) {
+                    appState.credentials = { ...appState.credentials, ...parsed.credentials };
+                }
+                renderApp();
+                showToast("Sauvegarde restaurée avec succès !", "success");
+            } catch (e) {
+                showToast("Format JSON invalide. Vérifie le texte collé.", "error");
+            }
+        }
+
+        function renderAdminView() {
+            if (adminPreviewMode) {
+                return renderGirlfriendView();
+            }
+
+            const exportPayload = JSON.stringify({
+                credentials: appState.credentials,
+                settings: appState.settings,
+                days: appState.days
+            }, null, 2);
+
+            return `
+                <!-- Barre supérieure Admin -->
+                <header class="sticky top-0 z-30 glass-panel border-b border-canard-400/25 px-4 sm:px-8 py-3.5">
+                    <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-3">
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-canard-400 to-mauve-500 text-obsidian-950 flex items-center justify-center font-bold shadow">
+                                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs text-canard-300 font-semibold uppercase tracking-wider block">Espace Créateur</span>
+                                <h1 class="font-serif font-bold text-lg text-white leading-none">Atelier Admin</h1>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center gap-2 sm:gap-3">
+                            <button 
+                                onclick="previewAsGirlfriend()"
+                                class="px-3.5 py-2 rounded-xl bg-gradient-to-r from-blue-600 to-mauve-600 hover:from-blue-500 hover:to-mauve-500 text-white text-xs sm:text-sm font-bold shadow transition flex items-center gap-2 cursor-pointer"
+                            >
+                                <i class="fa-solid fa-eye"></i>
+                                <span>Voir comme ${escapeHtml(appState.settings.recipientName)}</span>
+                            </button>
+
+                            <button 
+                                onclick="handleLogout()"
+                                class="px-3.5 py-2 rounded-xl bg-obsidian-950/85 border border-mauve-400/30 text-mauve-200 hover:text-white text-xs sm:text-sm font-medium transition flex items-center gap-2 cursor-pointer"
+                            >
+                                <i class="fa-solid fa-right-from-bracket"></i>
+                                <span class="hidden sm:inline">Déconnexion</span>
+                            </button>
+                        </div>
+                    </div>
+                </header>
+
+                <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-8">
+                    <!-- Onglets de navigation Admin -->
+                    <div class="flex flex-wrap gap-2 mb-8 bg-obsidian-950/80 p-1.5 rounded-2xl border border-canard-400/20 w-fit">
+                        <button 
+                            onclick="setAdminTab('days')"
+                            class="px-4 py-2.5 rounded-xl text-sm font-semibold transition flex items-center gap-2 cursor-pointer ${appState.activeAdminTab === 'days' ? 'bg-gradient-to-r from-canard-400 to-blue-400 text-obsidian-950 shadow' : 'text-sky-200 hover:text-white'}"
+                        >
+                            <i class="fa-solid fa-calendar-days"></i>
+                            <span>Les 25 Surprises</span>
+                        </button>
+                        <button 
+                            onclick="setAdminTab('settings')"
+                            class="px-4 py-2.5 rounded-xl text-sm font-semibold transition flex items-center gap-2 cursor-pointer ${appState.activeAdminTab === 'settings' ? 'bg-gradient-to-r from-canard-400 to-blue-400 text-obsidian-950 shadow' : 'text-sky-200 hover:text-white'}"
+                        >
+                            <i class="fa-solid fa-sliders"></i>
+                            <span>Paramètres & Accès</span>
+                        </button>
+                        <button 
+                            onclick="setAdminTab('backup')"
+                            class="px-4 py-2.5 rounded-xl text-sm font-semibold transition flex items-center gap-2 cursor-pointer ${appState.activeAdminTab === 'backup' ? 'bg-gradient-to-r from-canard-400 to-blue-400 text-obsidian-950 shadow' : 'text-sky-200 hover:text-white'}"
+                        >
+                            <i class="fa-solid fa-floppy-disk"></i>
+                            <span>Exporter / Sauvegarder</span>
+                        </button>
+                    </div>
+
+                    <!-- ONGLET 1 : ÉDITION DES 24 CASES -->
+                    ${appState.activeAdminTab === 'days' ? `
+                        <div class="mb-6 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                            <div>
+                                <h2 class="font-serif text-2xl font-bold text-white">Personnalise chaque jour de décembre</h2>
+                                <p class="text-sm text-sky-200/75">Clique sur une case pour modifier son message, son bon cadeau ou ajouter une photo.</p>
+                            </div>
+                            <span class="text-xs px-3 py-1.5 rounded-full bg-canard-500/15 text-canard-300 border border-canard-400/35 w-fit">
+                                Mode actuel : ${escapeHtml(getUnlockStatusLabel())}
+                            </span>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                            ${appState.days.map(dayObj => `
+                                <div class="glass-panel rounded-2xl p-5 flex flex-col justify-between hover:border-canard-400/55 transition">
+                                    <div>
+                                        <div class="flex items-center justify-between mb-3">
+                                            <div class="flex items-center gap-2.5">
+                                                <span class="w-9 h-9 rounded-xl bg-canard-500/20 border border-canard-400/40 text-canard-300 font-serif font-bold text-lg flex items-center justify-center">
+                                                    ${dayObj.day}
+                                                </span>
+                                                <span class="text-xs font-semibold text-mauve-200 bg-obsidian-950/80 px-2.5 py-1 rounded-lg border border-mauve-400/20">
+                                                    ${escapeHtml(dayObj.category)}
+                                                </span>
+                                            </div>
+                                            ${dayObj.imageUrl ? `<i class="fa-solid fa-image text-canard-300/75 text-xs" title="Contient une photo"></i>` : ''}
+                                        </div>
+
+                                        <h3 class="font-serif font-bold text-lg text-white mb-1.5 line-clamp-1">
+                                            ${escapeHtml(dayObj.title)}
+                                        </h3>
+                                        <p class="text-xs text-sky-200/75 line-clamp-2 mb-3 leading-relaxed">
+                                            ${escapeHtml(dayObj.message)}
+                                        </p>
+                                    </div>
+
+                                    <div class="pt-3 border-t border-canard-400/15 flex items-center justify-between gap-2">
+                                        <span class="text-[11px] text-mauve-300/90 truncate max-w-[60%]">
+                                            ${dayObj.coupon ? `<i class="fa-solid fa-ticket mr-1"></i>${escapeHtml(dayObj.coupon)}` : 'Sans bon cadeau'}
+                                        </span>
+                                        <button 
+                                            onclick="openEditDayModal(${dayObj.day})"
+                                            class="px-3 py-1.5 rounded-xl bg-canard-500/15 hover:bg-canard-400 text-canard-300 hover:text-obsidian-950 text-xs font-bold transition flex items-center gap-1.5 cursor-pointer"
+                                        >
+                                            <i class="fa-solid fa-pen"></i>
+                                            <span>Modifier</span>
+                                        </button>
+                                    </div>
+                                </div>
+                            `).join('')}
+                        </div>
+                    ` : ''}
+
+                    <!-- ONGLET 2 : PARAMÈTRES GÉNÉRAUX & IDENTIFIANTS -->
+                    ${appState.activeAdminTab === 'settings' ? `
+                        <form onsubmit="saveGeneralSettings(event)" class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                            <!-- Carte Apparence & Règles de dates -->
+                            <div class="glass-panel rounded-3xl p-6 space-y-5">
+                                <h2 class="font-serif text-xl font-bold text-canard-300 flex items-center gap-2">
+                                    <i class="fa-solid fa-sparkles text-mauve-400"></i>
+                                    <span>Textes & Ouverture des cases</span>
+                                </h2>
+
+                                <div>
+                                    <label class="block text-xs font-semibold text-canard-300 uppercase mb-1.5">Prénom de ta copine</label>
+                                    <input type="text" id="set-recipient" value="${escapeHtml(appState.settings.recipientName)}" class="w-full px-4 py-2.5 rounded-xl bg-obsidian-950/85 border border-canard-400/25 text-sm text-white">
+                                </div>
+
+                                <div>
+                                    <label class="block text-xs font-semibold text-canard-300 uppercase mb-1.5">Titre principal du calendrier</label>
+                                    <input type="text" id="set-title" value="${escapeHtml(appState.settings.calendarTitle)}" class="w-full px-4 py-2.5 rounded-xl bg-obsidian-950/85 border border-canard-400/25 text-sm text-white">
+                                </div>
+
+                                <div>
+                                    <label class="block text-xs font-semibold text-canard-300 uppercase mb-1.5">Sous-titre de bienvenue</label>
+                                    <textarea id="set-subtitle" rows="2" class="w-full px-4 py-2.5 rounded-xl bg-obsidian-950/85 border border-canard-400/25 text-sm text-white">${escapeHtml(appState.settings.welcomeSubtitle)}</textarea>
+                                </div>
+
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                                    <div>
+                                        <label class="block text-xs font-semibold text-canard-300 uppercase mb-1.5">Règle de déverrouillage</label>
+                                        <select id="set-unlock-mode" class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian-950 border border-canard-400/25 text-sm text-white">
+                                            <option value="real" ${appState.settings.unlockMode === 'real' ? 'selected' : ''}>Date réelle de décembre</option>
+                                            <option value="unlocked" ${appState.settings.unlockMode === 'unlocked' ? 'selected' : ''}>Tout débloquer (Test/Aperçu)</option>
+                                            <option value="simulated" ${appState.settings.unlockMode === 'simulated' ? 'selected' : ''}>Simuler un jour précis</option>
+                                        </select>
+                                    </div>
+                                    <div>
+                                        <label class="block text-xs font-semibold text-canard-300 uppercase mb-1.5">Jour simulé (1 à 25)</label>
+                                        <input type="number" id="set-sim-day" min="1" max="25" value="${appState.settings.simulatedDay}" class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian-950/85 border border-canard-400/25 text-sm text-white">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Carte Identifiants de connexion -->
+                            <div class="glass-panel rounded-3xl p-6 flex flex-col justify-between space-y-5">
+                                <div class="space-y-5">
+                                    <h2 class="font-serif text-xl font-bold text-canard-300 flex items-center gap-2">
+                                        <i class="fa-solid fa-key text-mauve-400"></i>
+                                        <span>Identifiants de connexion</span>
+                                    </h2>
+
+                                    <div class="p-4 rounded-2xl bg-obsidian-950/75 border border-mauve-400/25 space-y-3">
+                                        <p class="text-xs font-bold uppercase tracking-wider text-mauve-300">Accès pour ${escapeHtml(appState.settings.recipientName)}</p>
+                                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                                            <div>
+                                                <label class="block text-[11px] text-sky-200/70 mb-1">Nom d'utilisateur</label>
+                                                <input type="text" id="set-girl-user" value="${escapeHtml(appState.credentials.girlUsername)}" class="w-full px-3.5 py-2 rounded-xl bg-obsidian-900 border border-canard-400/20 text-sm text-white">
+                                            </div>
+                                            <div>
+                                                <label class="block text-[11px] text-sky-200/70 mb-1">Mot de passe</label>
+                                                <input type="text" id="set-girl-pass" value="${escapeHtml(appState.credentials.girlPassword)}" class="w-full px-3.5 py-2 rounded-xl bg-obsidian-900 border border-canard-400/20 text-sm text-white">
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="p-4 rounded-2xl bg-obsidian-950/75 border border-canard-400/25 space-y-3">
+                                        <p class="text-xs font-bold uppercase tracking-wider text-canard-300">Accès Administrateur (Toi)</p>
+                                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                                            <div>
+                                                <label class="block text-[11px] text-sky-200/70 mb-1">Nom d'utilisateur Admin</label>
+                                                <input type="text" id="set-admin-user" value="${escapeHtml(appState.credentials.adminUsername)}" class="w-full px-3.5 py-2 rounded-xl bg-obsidian-900 border border-canard-400/20 text-sm text-white">
+                                            </div>
+                                            <div>
+                                                <label class="block text-[11px] text-sky-200/70 mb-1">Mot de passe Admin</label>
+                                                <input type="text" id="set-admin-pass" value="${escapeHtml(appState.credentials.adminPassword)}" class="w-full px-3.5 py-2 rounded-xl bg-obsidian-900 border border-canard-400/20 text-sm text-white">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <button type="submit" class="w-full py-3.5 px-6 rounded-2xl bg-gradient-to-r from-canard-400 via-blue-500 to-mauve-500 hover:from-canard-300 hover:to-mauve-400 text-obsidian-950 font-bold shadow-lg transition cursor-pointer">
+                                    Enregistrer tous les paramètres
+                                </button>
+                            </div>
+                        </form>
+                    ` : ''}
+
+                    <!-- ONGLET 3 : EXPORT / IMPORT JSON POUR CONSERVER SES MODIFICATIONS -->
+                    ${appState.activeAdminTab === 'backup' ? `
+                        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                            <div class="glass-panel rounded-3xl p-6 space-y-4">
+                                <h2 class="font-serif text-xl font-bold text-canard-300">1. Sauvegarder tes modifications</h2>
+                                <p class="text-xs text-sky-200/80 leading-relaxed">
+                                    Copie ce code de sauvegarde après avoir modifié tes 25 cases pour conserver tes textes et identifiants précieusement.
+                                </p>
+                                <textarea id="export-json-area" readonly rows="10" class="w-full p-3.5 rounded-2xl bg-obsidian-950/90 border border-canard-400/25 font-mono text-xs text-canard-300">${escapeHtml(exportPayload)}</textarea>
+                                <button onclick="copyConfigToClipboard()" class="w-full py-3 px-5 rounded-xl bg-canard-400 hover:bg-canard-300 text-obsidian-950 font-bold text-sm transition flex items-center justify-center gap-2 cursor-pointer">
+                                    <i class="fa-solid fa-copy"></i>
+                                    <span>Copier toute la configuration</span>
+                                </button>
+                            </div>
+
+                            <div class="glass-panel rounded-3xl p-6 space-y-4">
+                                <h2 class="font-serif text-xl font-bold text-mauve-300">2. Restaurer une sauvegarde</h2>
+                                <p class="text-xs text-sky-200/80 leading-relaxed">
+                                    Colle ici une configuration sauvegardée précédemment pour recharger instantanément tes 25 cases personnalisées.
+                                </p>
+                                <textarea id="import-json-area" rows="10" placeholder='Colle ton code JSON sauvegardé ici...' class="w-full p-3.5 rounded-2xl bg-obsidian-950/90 border border-mauve-400/25 font-mono text-xs text-white"></textarea>
+                                <button onclick="importConfigFromJson()" class="w-full py-3 px-5 rounded-xl bg-mauve-500 hover:bg-mauve-400 text-white font-bold text-sm transition flex items-center justify-center gap-2 cursor-pointer">
+                                    <i class="fa-solid fa-upload"></i>
+                                    <span>Charger cette configuration</span>
+                                </button>
+                            </div>
+                        </div>
+                    ` : ''}
+                </main>
+            `;
+        }
+
+        /**
+         * ============================================================================
+         * RENDU PRINCIPAL DE L'APPLICATION
+         * ============================================================================
+         */
+        function renderApp() {
+            const root = document.getElementById('app');
+            if (!appState.currentUser) {
+                root.innerHTML = renderLoginView();
+            } else if (appState.currentUser === 'admin') {
+                root.innerHTML = renderAdminView();
+            } else {
+                root.innerHTML = renderGirlfriendView();
+            }
+        }
+
+        /**
+         * ============================================================================
+         * ANIMATION DE NEIGE DOUCE SUR CANVAS RESPONSIVE
+         * ============================================================================
+         */
+        function initSnowfall() {
+            const canvas = document.getElementById('snow-canvas');
+            if (!canvas) return;
+            const ctx = canvas.getContext('2d');
+            let width = canvas.width = window.innerWidth;
+            let height = canvas.height = window.innerHeight;
+
+            const flakeCount = Math.min(95, Math.floor((width * height) / 14000));
+            const snowColors = [
+                '224, 242, 254', // Bleu glacé
+                '94, 234, 212',  // Bleu canard clair
+                '216, 180, 254'  // Mauve doux
+            ];
+            const flakes = Array.from({ length: flakeCount }, () => ({
+                x: Math.random() * width,
+                y: Math.random() * height,
+                r: Math.random() * 2.6 + 0.8,
+                speedY: Math.random() * 0.75 + 0.25,
+                speedX: Math.random() * 0.4 - 0.2,
+                opacity: Math.random() * 0.55 + 0.18,
+                color: snowColors[Math.floor(Math.random() * snowColors.length)]
+            }));
+
+            window.addEventListener('resize', () => {
+                width = canvas.width = window.innerWidth;
+                height = canvas.height = window.innerHeight;
+            });
+
+            function animateSnow() {
+                ctx.clearRect(0, 0, width, height);
+                for (const f of flakes) {
+                    ctx.beginPath();
+                    ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+                    ctx.fillStyle = `rgba(${f.color}, ${f.opacity})`;
+                    ctx.fill();
+
+                    f.y += f.speedY;
+                    f.x += f.speedX;
+
+                    if (f.y > height) {
+                        f.y = -5;
+                        f.x = Math.random() * width;
+                    }
+                    if (f.x > width) f.x = 0;
+                    if (f.x < 0) f.x = width;
+                }
+                requestAnimationFrame(animateSnow);
+            }
+
+            animateSnow();
+        }
+
+        // Initialisation au chargement complet de la page
+        window.onload = function () {
+            initSnowfall();
+            renderApp();
+        };
+    </script>
 </body>
 </html>
